@@ -1,0 +1,45 @@
+{
+  "name": "api-sort-contract-doctor",
+  "version": "0.1.0",
+  "description": "CLI checker for API sort contract documentation quality.",
+  "type": "module",
+  "bin": {
+    "api-sort-contract-doctor": "bin/api-sort-contract-doctor.js"
+  },
+  "scripts": {
+    "check": "node --test && node bin/api-sort-contract-doctor.js examples/good.md --min-score 85 && node bin/api-sort-contract-doctor.js examples/bad.md --min-score 90 --expect-fail",
+    "test": "node --test"
+  },
+  "keywords": [
+    "api",
+    "sorting",
+    "order-by",
+    "pagination",
+    "developer-experience",
+    "documentation",
+    "cli"
+  ],
+  "author": "funnyhcat-dotcom",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "examples/",
+    "docs/",
+    "assets/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/funnyhcat-dotcom/api-sort-contract-doctor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/funnyhcat-dotcom/api-sort-contract-doctor/issues"
+  },
+  "homepage": "https://github.com/funnyhcat-dotcom/api-sort-contract-doctor#readme"
+}

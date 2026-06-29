@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f172a"/>
+  <rect x="70" y="70" width="1060" height="490" rx="34" fill="#111827" stroke="#f97316" stroke-width="4"/>
+  <text x="120" y="205" fill="#ffedd5" font-family="Arial, sans-serif" font-size="72" font-weight="700">api-sort-contract-doctor</text>
+  <text x="120" y="292" fill="#fed7aa" font-family="Arial, sans-serif" font-size="34">Make API ordering stable and predictable.</text>
+  <text x="120" y="382" fill="#f8fafc" font-family="ui-monospace, Menlo, monospace" font-size="30">sort • tie-breakers • nulls • cursors • indexes</text>
+  <text x="120" y="462" fill="#fdba74" font-family="ui-monospace, Menlo, monospace" font-size="30">npx api-sort-contract-doctor docs/sorting.md</text>
+</svg>
